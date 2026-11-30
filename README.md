@@ -1,4 +1,5 @@
-### Bonjour, moi c'est Mame Sadio 👋
+### Bonjour, moi c'est Mame Sadio Guissé
+
 
 Étudiante en dernière année de Licence Génie Logiciel (GLSI) à l'École Supérieure Polytechnique de Dakar.
 J'aime partir d'une question toute simple du quotidien et la suivre jusqu'à une application en ligne, testée et utilisée.
